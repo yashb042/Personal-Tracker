@@ -458,5 +458,17 @@
     "plannedTomorrow": false,
     "id": "mx0nz36bd5jrqwq0s9j",
     "updatedAt": "2026-11-28T17:08:15.443Z"
+  },
+  {
+    "date": "2026-11-30",
+    "kegel": "No",
+    "sleepTime": "12:30 AM",
+    "wakeUpTime": "8 AM",
+    "laptopDropTime": "10 PM",
+    "gymOrSports": true,
+    "practicedGuitar": false,
+    "plannedTomorrow": false,
+    "id": "mx3a5cojz9en2uhkngo",
+    "updatedAt": "2026-11-30T13:04:31.603Z"
   }
 ]
